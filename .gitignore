@@ -1,0 +1,49 @@
+# ROS and Catkin build output
+/*/build/
+/*/devel/
+/*/install/
+/drivers/*/build/
+/drivers/*/devel/
+/drivers/*/install/
+build_isolated/
+devel_isolated/
+install_isolated/
+.catkin_tools/
+.catkin_workspace
+.obj-*/
+CMakeCache.txt
+CMakeFiles/
+cmake-build-*/
+
+# Local dependency bundles and duplicate archives
+/deb/
+/system/opencv_4.2.0/
+/transfer.tar
+/drivers/realsense_ws/src/realsense-ros-2.3.2.zip
+/football/src/football/src.zip
+/voa/src/models/MINI_*.zip
+*.deb
+*.whl
+
+# Local recordings, logs and generated model exports
+*.bag
+*.db3
+*.log
+/transfer/nx2app_log.txt
+/track/model/*.engine
+/track/model/*.onnx
+/voa/src/models/Lite3/Lite3/urdf-viz
+
+# Editor, Python and local environment files
+.vscode/
+.idea/
+.VSCodeCounter/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+!.env.example
